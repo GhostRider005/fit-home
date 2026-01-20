@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitHome Challenge - 3 Mois de Transformation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="assets/icons/muscle.svg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-dumbbell"></i>
+                <span>FitHome<span class="brand-highlight">Challenge</span></span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active"><i class="fas fa-home"></i> Accueil</a>
+                <a href="#program" class="nav-link"><i class="fas fa-calendar-alt"></i> Programme</a>
+                <a href="#exercises" class="nav-link"><i class="fas fa-running"></i> Exercices</a>
+                <a href="#dashboard" class="nav-link"><i class="fas fa-tachometer-alt"></i> Tableau de Bord</a>
+                <a href="#journal" class="nav-link"><i class="fas fa-book"></i> Journal</a>
+                <a href="#planner" class="nav-link"><i class="fas fa-clock"></i> Planificateur</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge">Programme Officiel</span>
+                    <span class="badge badge-highlight">3 Mois</span>
+                </div>
+                <h1 class="hero-title">Transformez Votre Corps<br><span class="text-gradient">à la Maison</span></h1>
+                <p class="hero-subtitle">Programme d'entraînement intensif du 28 Janvier au 24 Avril 2026</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <i class="fas fa-dumbbell"></i>
+                        <div>
+                            <h3>5 Exercices</h3>
+                            <p>Pas d'équipement nécessaire</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-calendar-check"></i>
+                        <div>
+                            <h3>36 Séances</h3>
+                            <p>Lundi, Mercredi, Vendredi</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-trophy"></i>
+                        <div>
+                            <h3>3 Phases</h3>
+                            <p>Adaptation → Intensification → Défi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="countdown">
+                    <h3>Début du Challenge dans :</h3>
+                    <div class="countdown-timer" id="countdownTimer">
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="days">00</span>
+                            <span class="countdown-label">Jours</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="hours">00</span>
+                            <span class="countdown-label">Heures</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="minutes">00</span>
+                            <span class="countdown-label">Minutes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg" id="startChallenge">
+                        <i class="fas fa-play-circle"></i> Démarrer Mon Programme
+                    </button>
+                    <button class="btn btn-outline btn-lg">
+                        <i class="fas fa-video"></i> Voir la Démo
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="workout-preview">
+                    <div class="exercise-preview active" data-exercise="pushups">
+                        <div class="exercise-label">Pompes Classiques</div>
+                    </div>
+                    <div class="exercise-preview" data-exercise="diamond">
+                        <div class="exercise-label">Pompes Diamant</div>
+                    </div>
+                    <div class="exercise-preview" data-exercise="dips">
+                        <div class="exercise-label">Dips Chaise</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programme Section -->
+    <section id="program" class="section program-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Programme sur 3 Mois</h2>
+                <p class="section-subtitle">Structure progressive pour des résultats durables</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-phase phase-adaptation">
+                    <div class="phase-header">
+                        <div class="phase-number">Phase 1</div>
+                        <h3 class="phase-title">Adaptation</h3>
+                        <p class="phase-duration">Semaines 1-4</p>
+                    </div>
+                    <div class="phase-content">
+                        <h4>Objectif : Maîtrise Technique</h4>
+                        <ul class="phase-features">
+                            <li><i class="fas fa-check-circle"></i> Apprentissage des mouvements</li>
+                            <li><i class="fas fa-check-circle"></i> Développement endurance musculaire</li>
+                            <li><i class="fas fa-check-circle"></i> Routine d'entraînement régulière</li>
+                        </ul>
+                        <div class="phase-stats">
+                            <div class="stat">
+                                <strong>12 Séances</strong>
+                                <span>L-M-V uniquement</span>
+                            </div>
+                            <div class="stat">
+                                <strong>60 min/séance</strong>
+                                <span>Incluant échauffement</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-phase phase-intensification">
+                    <div class="phase-header">
+                        <div class="phase-number">Phase 2</div>
+                        <h3 class="phase-title">Intensification</h3>
+                        <p class="phase-duration">Semaines 5-8</p>
+                    </div>
+                    <div class="phase-content">
+                        <h4>Objectif : Gain de Force</h4>
+                        <ul class="phase-features">
+                            <li><i class="fas fa-check-circle"></i> Augmentation volume d'entraînement</li>
+                            <li><i class="fas fa-check-circle"></i> Introduction de variantes</li>
+                            <li><i class="fas fa-check-circle"></i> Focus sur la progression</li>
+                        </ul>
+                        <div class="phase-stats">
+                            <div class="stat">
+                                <strong>+20-30%</strong>
+                                <span>Augmentation répétitions</span>
+                            </div>
+                            <div class="stat">
+                                <strong>Variantes</strong>
+                                <span>Exercices modifiés</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-phase phase-challenge">
+                    <div class="phase-header">
+                        <div class="phase-number">Phase 3</div>
+                        <h3 class="phase-title">Défi</h3>
+                        <p class="phase-duration">Semaines 9-12</p>
+                    </div>
+                    <div class="phase-content">
+                        <h4>Objectif : Performance Maximale</h4>
+                        <ul class="phase-features">
+                            <li><i class="fas fa-check-circle"></i> Entraînement en circuit</li>
+                            <li><i class="fas fa-check-circle"></i> Développement explosivité</li>
+                            <li><i class="fas fa-check-circle"></i> Dépassement des limites</li>
+                        </ul>
+                        <div class="phase-stats">
+                            <div class="stat">
+                                <strong>Circuits</strong>
+                                <span>3 tours minimum</span>
+                            </div>
+                            <div class="stat">
+                                <strong>Records Perso</strong>
+                                <span>Objectifs dépassés</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="calendar-container">
+                <h3 class="calendar-title">Calendrier des Séances</h3>
+                <div class="calendar" id="trainingCalendar">
+                    <!-- Généré dynamiquement par JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercices Section -->
+    <section id="exercises" class="section exercises-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Exercices du Programme</h2>
+                <p class="section-subtitle">Technique parfaite pour des résultats optimaux</p>
+            </div>
+
+            <div class="exercises-grid" id="exercisesContainer">
+                <!-- Les exercices seront chargés dynamiquement depuis JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Tableau de Bord -->
+    <section id="dashboard" class="section dashboard-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mon Tableau de Bord</h2>
+                <p class="section-subtitle">Suivez votre progression en temps réel</p>
+            </div>
+
+            <div class="dashboard-content">
+                <div class="dashboard-overview">
+                    <div class="overview-card">
+                        <div class="overview-header">
+                            <h3>Aujourd'hui</h3>
+                            <div class="date-display" id="currentDate"></div>
+                        </div>
+                        <div class="today-workout" id="todayWorkout">
+                            <!-- Chargé dynamiquement -->
+                        </div>
+                        <div class="weather-info" id="weatherInfo">
+                            <i class="fas fa-sun"></i>
+                            <div>
+                                <strong>Météo favorable</strong>
+                                <span>Parfait pour l'entraînement</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card-large">
+                            <div class="stat-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>Progression Globale</h3>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="globalProgress" style="width: 0%"></div>
+                                </div>
+                                <div class="stat-numbers">
+                                    <span id="completionRate">0%</span>
+                                    <span> / 100%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stat-card-large">
+                            <div class="stat-icon">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>Séances Complétées</h3>
+                                <div class="stat-main" id="completedSessions">0</div>
+                                <div class="stat-sub">sur 36 sessions totales</div>
+                            </div>
+                        </div>
+
+                        <div class="stat-card-large">
+                            <div class="stat-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>Temps Total</h3>
+                                <div class="stat-main" id="totalTime">0h 00m</div>
+                                <div class="stat-sub">d'entraînement cumulé</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-charts">
+                    <div class="chart-container">
+                        <h3>Progression Mensuelle</h3>
+                        <canvas id="progressChart"></canvas>
+                    </div>
+
+                    <div class="achievements">
+                        <h3>Badges Débloqués</h3>
+                        <div class="badges-grid" id="badgesContainer">
+                            <!-- Badges dynamiques -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journal d'Entraînement -->
+    <section id="journal" class="section journal-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Journal d'Entraînement</h2>
+                <p class="section-subtitle">Enregistrez chaque séance pour mesurer vos progrès</p>
+            </div>
+
+            <div class="journal-container">
+                <div class="journal-form">
+                    <div class="form-header">
+                        <h3>Ajouter une Séance</h3>
+                        <div class="date-selector">
+                            <button class="btn-date" id="prevDate"><i class="fas fa-chevron-left"></i></button>
+                            <input type="date" id="sessionDate" class="date-input">
+                            <button class="btn-date" id="nextDate"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="session-form" id="sessionForm">
+                        <!-- Formulaire généré dynamiquement -->
+                    </div>
+
+                    <div class="form-actions">
+                        <button class="btn btn-success" id="saveSession">
+                            <i class="fas fa-save"></i> Sauvegarder la Séance
+                        </button>
+                        <button class="btn btn-outline" id="markRestDay">
+                            <i class="fas fa-bed"></i> Marquer comme Repos
+                        </button>
+                    </div>
+                </div>
+
+                <div class="journal-history">
+                    <h3>Historique des Séances</h3>
+                    <div class="history-filters">
+                        <select id="historyFilter" class="filter-select">
+                            <option value="all">Toutes les séances</option>
+                            <option value="week">Cette semaine</option>
+                            <option value="month">Ce mois</option>
+                        </select>
+                    </div>
+                    <div class="history-list" id="historyList">
+                        <!-- Historique chargé dynamiquement -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="heatmap-container">
+                <h3>Consistance d'Entraînement</h3>
+                <div class="heatmap" id="consistencyHeatmap">
+                    <!-- Heatmap générée dynamiquement -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planificateur -->
+    <section id="planner" class="section planner-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Planificateur Hebdomadaire</h2>
+                <p class="section-subtitle">Organisez votre semaine d'entraînement</p>
+            </div>
+
+            <div class="planner-container">
+                <div class="week-planner">
+                    <div class="week-header">
+                        <button class="btn-week" id="prevWeek"><i class="fas fa-chevron-left"></i></button>
+                        <h3 id="currentWeek">Semaine 1 - 28 Jan</h3>
+                        <button class="btn-week" id="nextWeek"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+
+                    <div class="week-grid" id="weekGrid">
+                        <!-- Grille hebdomadaire générée dynamiquement -->
+                    </div>
+                </div>
+
+                <div class="planner-tools">
+                    <div class="tool-card">
+                        <h3><i class="fas fa-stopwatch"></i> Chronomètre Intervalle</h3>
+                        <div class="interval-timer">
+                            <div class="timer-display" id="timerDisplay">00:00</div>
+                            <div class="timer-controls">
+                                <button class="btn-timer" id="startTimer"><i class="fas fa-play"></i></button>
+                                <button class="btn-timer" id="pauseTimer"><i class="fas fa-pause"></i></button>
+                                <button class="btn-timer" id="resetTimer"><i class="fas fa-redo"></i></button>
+                            </div>
+                            <div class="interval-settings">
+                                <div class="setting">
+                                    <label>Travail (sec):</label>
+                                    <input type="number" id="workTime" value="45" min="10" max="300">
+                                </div>
+                                <div class="setting">
+                                    <label>Repos (sec):</label>
+                                    <input type="number" id="restTime" value="15" min="5" max="180">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <h3><i class="fas fa-calculator"></i> Calculateur de Progression</h3>
+                        <div class="progress-calculator">
+                            <div class="calc-input">
+                                <label>Répétitions actuelles (Pompes):</label>
+                                <input type="number" id="currentReps" value="20" min="1" max="100">
+                            </div>
+                            <button class="btn btn-primary" id="calculateProgress">Calculer Objectifs</button>
+                            <div class="calc-result" id="progressResult">
+                                <!-- Résultats calculés -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="nav-brand">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>FitHome<span class="brand-highlight">Challenge</span></span>
+                    </div>
+                    <p class="footer-description">
+                        Programme d'entraînement à domicile sur 3 mois.<br>
+                        Démarrage le 28 Janvier 2026.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Programme</h4>
+                        <a href="#program">Phases d'entraînement</a>
+                        <a href="#exercises">Exercices détaillés</a>
+                        <a href="#planner">Planificateur</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Suivi</h4>
+                        <a href="#dashboard">Tableau de bord</a>
+                        <a href="#journal">Journal</a>
+                        <a href="#planner">Outils</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Ressources</h4>
+                        <a href="#" id="exportData">Exporter mes données</a>
+                        <a href="#" id="printProgram">Imprimer programme</a>
+                        <a href="#" id="resetData">Réinitialiser</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FitHome Challenge. Tous droits réservés.</p>
+                <div class="social-links">
+                    <button class="btn-social" id="shareBtn">
+                        <i class="fas fa-share-alt"></i> Partager
+                    </button>
+                    <button class="btn-social" id="notificationsBtn">
+                        <i class="fas fa-bell"></i> Notifications
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal pour notifications -->
+    <div class="modal" id="notificationModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Paramètres de Notifications</h3>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="notification-setting">
+                    <input type="checkbox" id="dailyReminder" checked>
+                    <label for="dailyReminder">Rappel quotidien d'entraînement</label>
+                </div>
+                <div class="notification-setting">
+                    <input type="checkbox" id="achievementAlerts" checked>
+                    <label for="achievementAlerts">Alertes de succès</label>
+                </div>
+                <div class="notification-setting">
+                    <input type="checkbox" id="restDayReminders">
+                    <label for="restDayReminders">Rappels de jours de repos</label>
+                </div>
+                <div class="time-setting">
+                    <label>Heure du rappel :</label>
+                    <input type="time" id="reminderTime" value="18:00">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="saveNotifications">Sauvegarder</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
